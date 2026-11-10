@@ -1,10 +1,10 @@
 skill,level,evidence
 Python,4,"Scripts d'analyse de données dans plusieurs projets : analyse des réponses à des questionnaires (projet data analyst 3A), scraping et calcul d'indicateurs, séries temporelles, projets de prédiction"
-SQL,2,"Utilisé dans le projet de prédiction boursière (projet de groupe 4A)"
+SQL,4,"Utilisé dans le projet de prédiction boursière (projet de groupe 4A)"
 Power BI,3,"Projet de tableau de bord sur la pollution (fichier ProjetPollution.pbix)"
 Machine learning,3,"Projet de prédiction de souscription d'assurance automobile et application de prédiction boursière (projet de groupe 4A)"
 Git,4,"Dépôts GitHub pour tous mes TD et projets, avec commits, pull et résolution de conflits de synchronisation"
-GitHub Actions,3,"Workflows automatisés (collecte de données planifiée, recalcul d'indicateurs, publication) dans mes TD de Business Intelligence"
+GitHub Actions,4,"Workflows automatisés (collecte de données planifiée, recalcul d'indicateurs, publication) dans mes TD de Business Intelligence"
 CI/CD,3,"Pipeline GitHub Actions d'un projet DevOps (installation, tests unitaires, création automatique d'un tag de version)"
 Docker,3,"Conteneurisation d'une API Node.js (Dockerfile node:18-alpine, Docker Compose) dans un projet DevOps"
 Node.js/Express,2,"API REST avec deux routes (accueil et health check) dans un projet DevOps"
