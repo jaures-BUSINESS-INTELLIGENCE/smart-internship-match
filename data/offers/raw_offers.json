@@ -1,0 +1,1562 @@
+{
+  "count": 403,
+  "mean": 25912.64,
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+  "results": [
+    {
+      "created": "2026-11-09T08:24:43Z",
+      "latitude": 43.4082,
+      "title": "Stage - Informatique / Data Scientist- F/H (Stage)",
+      "salary_is_predicted": "0",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Occitanie",
+          "Haute-Garonne"
+        ],
+        "display_name": "Haute-Garonne, Occitanie"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "THALES SA"
+      },
+      "longitude": 1.13894,
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1ODkwNzk1NCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.osG5dL9OMQ5bgdx7kiCLYh-zqvpBnxqQ7ET_O5NlL-M",
+      "description": "Depuis plus de vingt ans, Thales déploie de façon proactive une politique affirmée en matière de responsabilité d’entreprise fondée sur les standards internationaux les plus élevés. Celle ci est en parfait accord avec la raison d’être que l’entreprise a adoptée en 2020, Construisons ensemble un avenir de confiance. À travers cette démarche, le Groupe répond aux demandes de ses clients, de ses collaborateurs, des investisseurs et des marchés financiers pour une entreprise toujours plus performan…",
+      "redirect_url": "https://www.adzuna.fr/land/ad/5958907954?se=5jVlvkTd8RG2ju3U9MuxdQ&utm_medium=api&utm_source=ffad063d&v=1BC4A65935F9F082C08E50781AF48D1C76F80860",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5958907954"
+    },
+    {
+      "title": "Stage Informatique-Cybersécurité - 6 mois F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-10-01T06:57:30Z",
+      "latitude": 44.88613,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/land/ad/5904838586?se=5jVlvkTd8RG2ju3U9MuxdQ&utm_medium=api&utm_source=ffad063d&v=B7006ABBCAF6B8C502900B8FFB28E374BCE3F4A4",
+      "id": "5904838586",
+      "company": {
+        "display_name": "FrenchTex",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 4.38683,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Ardèche",
+          "Tournon-sur-Rhône",
+          "Saint-Martin-de-Valamas"
+        ],
+        "display_name": "Saint-Martin-de-Valamas, Tournon-sur-Rhône"
+      },
+      "description": "Entreprise : Fondé en 1898, Chomarat™ est un groupe industriel familial, référent dans l'univers des matériaux composites et des textiles techniques. Le groupe s'appuie sur une organisation internationale avec 4 sites en France, en Chine, en Tunisie et aux États-Unis. En France, f idèle à la région qui l'a vu naître, le groupe Chomarat™ est établi en Ardèche où se trouvent également les 3 principaux sites de production. Spécialisées par technologie, ces trois unités destinées à la production de…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTA0ODM4NTg2In0.rtg0pSsP-BRSrLhPbeww1R7SX34AUAQ_XKUb0p1XaGE"
+    },
+    {
+      "id": "5956766388",
+      "redirect_url": "https://www.adzuna.fr/details/5956766388?utm_medium=api&utm_source=ffad063d",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTU2NzY2Mzg4In0.HrC_UC3tnli7__GYAOKIfLtXb4ecspwfbtHCpiFaa4Y",
+      "description": "Lieu : Toulouse, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels…",
+      "location": {
+        "display_name": "Toulouse, Haute-Garonne",
+        "area": [
+          "France",
+          "Occitanie",
+          "Haute-Garonne",
+          "Toulouse"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "display_name": "THALES",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 1.44295,
+      "salary_is_predicted": "0",
+      "title": "STAGE – Informatique / Gestion de stock– F/H",
+      "latitude": 43.60436,
+      "created": "2026-11-07T11:01:13Z"
+    },
+    {
+      "id": "5927707225",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Unknown",
+        "tag": "unknown"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5927707225?utm_medium=api&utm_source=ffad063d",
+      "description": "Informations générales Entité de rattachement Nous rejoindre, c'est intégrer une entreprise d'envergure mondiale. Mû par la recherche permanente de l'innovation et de l'excellence, pionnier et leader des technologies propres et de la mobilité durable, le Groupe entend rester à la pointe des grandes tendances qui font bouger le monde. Fort de son efficience, de son agilité et de son esprit d'équipe, le Groupe fait preuve d'exigence et d'audace pour définir la mobilité de demain. Pour réussir ces…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkyNzcwNzIyNSIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.gVQRl_5aKQNoU7CguFbf7lPv052RbaJNnMCdsiSYeAc",
+      "company": {
+        "display_name": "Stellantis",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "display_name": "France",
+        "area": [
+          "France"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "0",
+      "title": "Stage : informatique/électronique",
+      "created": "2026-10-14T18:22:25Z"
+    },
+    {
+      "latitude": 43.4082,
+      "created": "2026-10-20T17:41:18Z",
+      "salary_is_predicted": "0",
+      "title": "STAGE - Informatique / Gestion de stock- F/H (Stage)",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTM1NTQ2MDg1In0.lzEYguLaOoRK1q_SpgYX5BT5JcbrrvDOiPlYVst3p8A",
+      "description": "Depuis plus de vingt ans, Thales déploie de façon proactive une politique affirmée en matière de responsabilité d’entreprise fondée sur les standards internationaux les plus élevés. Celle ci est en parfait accord avec la raison d’être que l’entreprise a adoptée en 2020, Construisons ensemble un avenir de confiance. À travers cette démarche, le Groupe répond aux demandes de ses clients, de ses collaborateurs, des investisseurs et des marchés financiers pour une entreprise toujours plus performan…",
+      "contract_type": "contract",
+      "longitude": 1.13894,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "THALES SA"
+      },
+      "location": {
+        "display_name": "Haute-Garonne, Occitanie",
+        "area": [
+          "France",
+          "Occitanie",
+          "Haute-Garonne"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5935546085",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Unknown",
+        "tag": "unknown"
+      },
+      "redirect_url": "https://www.adzuna.fr/land/ad/5935546085?se=5jVlvkTd8RG2ju3U9MuxdQ&utm_medium=api&utm_source=ffad063d&v=49762A81433486598B86E0DC2997F6B7B9E3DFE3"
+    },
+    {
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Le Plessis-Robinson, Antony",
+        "area": [
+          "France",
+          "Ile-de-France",
+          "Hauts-de-Seine",
+          "Antony",
+          "Le Plessis-Robinson"
+        ]
+      },
+      "longitude": 2.26326,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "MBDA Missile Systems"
+      },
+      "contract_type": "contract",
+      "description": "Stage Informatique : Data Enginner F/H Votre environnement de travail Au sein de la Direction Strategy & Future Growth , vous intégrez l'équipe en charge de la veille du marché au sein du secteur de la défense. Objectif de votre stage : Participer à l'amélioration continue des analyses et outillages DATA utilisés par l'ensemble de l'équipe. Votre quotidien Grâce à vos compétences, vous : Travaillez en étroite collaboration avec les analystes en veille stratégique afin de soutenir leurs activité…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1MDAzMDg2MiIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.41CibWagXOOWWQODDnBamdLzjVL8rJBYBx0kIIN2plo",
+      "redirect_url": "https://www.adzuna.fr/details/5950030862?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "label": "Emplois Diplômés",
+        "tag": "graduate-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5950030862",
+      "created": "2026-11-02T03:26:27Z",
+      "latitude": 48.78101,
+      "title": "Stage Informatique : Data Enginner F/H",
+      "salary_is_predicted": "0"
+    },
+    {
+      "salary_is_predicted": "0",
+      "contract_time": "full_time",
+      "title": "Stage - Informatique / Gestion de projet F/H",
+      "created": "2026-09-23T18:11:35Z",
+      "salary_max": 12600,
+      "id": "5895380212",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 12600,
+      "redirect_url": "https://www.adzuna.fr/details/5895380212?utm_medium=api&utm_source=ffad063d",
+      "description": "Informations générales Entité légale Framatome, filiale d'EDF, conçoit, entretient et installe des composants et des combustibles ainsi que des systèmes de contrôle-commande pour les centrales nucléaires. Ses plus de 22 000 salariés permettent chaque jour aux clients de produire un mix énergétique bas-carbone toujours plus propre, plus sûr et plus économique. Ils développent aussi des solutions pour les secteurs de la défense, de la médecine nucléaire et du spatial. Implantée dans une vingtaine…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1ODk1MzgwMjEyIn0.M6mM_fDCw3XpWygnI2ORrXewmvfYoVSLi5bls6IysM4",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Framatome"
+      },
+      "location": {
+        "display_name": "France",
+        "area": [
+          "France"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      }
+    },
+    {
+      "category": {
+        "label": "Emplois Diplômés",
+        "tag": "graduate-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5819385603?utm_medium=api&utm_source=ffad063d",
+      "id": "5819385603",
+      "longitude": 6.228797,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Madame Vacances"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Savoie"
+        ],
+        "display_name": "Savoie, Auvergne-Rhône-Alpes",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Au sein du service informatique, vous participerez au support des équipes et à la préparation des infrastructures informatiques du groupe. À ce titre, vos principales missions seront les suivantes : Trier, organiser et préparer les fichiers dans le cadre de la migration vers Microsoft Office 365. Créer les comptes utilisateurs et configurer les nouvelles sessions de travail. Assurer la gestion et la mise à jour du stock de matériel informatique. Apporter un support informatique de premier nivea…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTgxOTM4NTYwMyIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.h9Un_wR6ov7pHLw2jQncuJaqDHdraa6klQtjmTAu_gw",
+      "contract_type": "contract",
+      "title": "Stage : Stage informatique (support back office)",
+      "salary_is_predicted": "0",
+      "created": "2026-07-29T07:30:44Z",
+      "latitude": 45.50167
+    },
+    {
+      "title": "Stage : Stage Informatique Développement H/F",
+      "salary_is_predicted": "0",
+      "created": "2025-11-10T19:47:26Z",
+      "latitude": 45.15861,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Emplois Diplômés",
+        "tag": "graduate-jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5489684394?utm_medium=api&utm_source=ffad063d",
+      "id": "5489684394",
+      "company": {
+        "display_name": "Groupe SOTHYS",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 1.53263,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Brive-la-Gaillarde-Sud-Ouest, Brive-la-Gaillarde",
+        "area": [
+          "France",
+          "Nouvelle-Aquitaine",
+          "Corrèze",
+          "Brive-la-Gaillarde",
+          "Brive-la-Gaillarde-Sud-Ouest"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1NDg5Njg0Mzk0In0.J7h9cRj5ZI-d0Czf22cDOkChN8E0cUe3cTTqdlzYjUk",
+      "description": "Le groupe SOTHYS est une entreprise familiale et indépendante qui développe depuis 1966, en France et à l’international un savoir-faire reconnu dans la cosmétique professionnelle au travers des marques SOTHYS, BERNARD CASSIERE et BEAUTY GARDEN. Le Groupe recherche pour son siège administratif. Poste : STAGIAIRE DEVELOPPEUR WEB FULL STACK h/f Rattaché(e) au Webmaster, vous participez à la conception, au développement, à la maintenance corrective et évolutive d’applications Web. Stage 4/6 mois – …",
+      "contract_type": "contract"
+    },
+    {
+      "latitude": 47.409153,
+      "created": "2025-11-12T20:36:53Z",
+      "salary_is_predicted": "0",
+      "title": "Stage : Stage Informatique Développement H/F",
+      "contract_type": "contract",
+      "description": "Digital Escapade est une jeune entreprise innovante qui conçoit et développe des activités ludiques nouvelles : Escape-games géants et connectés, jeux de pistes digitaux, live city game, escape-games évènementiels, escape-games en kit… Notre leitmotiv est de proposer de nouvelles expériences de jeu qui s’adaptent à toutes sortes de lieux (extérieurs ou intérieurs) tout en permettant la participation de deux joueurs jusqu'à plusieurs centaines simultanément selon les applications. Pour cela, nou…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTQ5MjY0ODA1OCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.PtmUjqYEVEWUDiJOO2S_hxKLpd9PsvCTSdyuonRqiRw",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Pays de la Loire",
+          "Loire-Atlantique"
+        ],
+        "display_name": "Loire-Atlantique, Pays de la Loire"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "DIGITAL ESCAPADE"
+      },
+      "longitude": -1.542898,
+      "id": "5492648058",
+      "redirect_url": "https://www.adzuna.fr/details/5492648058?utm_medium=api&utm_source=ffad063d",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Emplois Diplômés",
+        "tag": "graduate-jobs"
+      }
+    },
+    {
+      "latitude": 45.76043,
+      "created": "2025-11-10T19:47:23Z",
+      "salary_is_predicted": "0",
+      "title": "Stage : Stage Informatique Développement H/F",
+      "description": "L’ENTREPRISE Sodiwin a pour vocation de proposer un logiciel de gestion type ERP pour les TPE et petites PME, accessible et facile d'utilisation tout en apportant à ces utilisateurs l'ensemble des fonctionnalités nécessaires au bon fonctionnement des flux de gestion d'une entreprise. VOTRE MISSION Au sein d'une équipe jeune et dynamique composée de 5 personnes, votre rôle sera de participer à la refonte technique du progiciel existant dans les technologies actuelles. Votre stage s’articulera pr…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1NDg5Njg0MzM1In0.bBFwylhLjJ6MuBCiGkAPNdFrAD5_l85pvckgMqs6IrI",
+      "contract_type": "contract",
+      "longitude": 4.84891,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Sodiwin"
+      },
+      "location": {
+        "display_name": "1er-Arrondissement, Lyon",
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Rhône",
+          "Lyon",
+          "1er-Arrondissement"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5489684335",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "graduate-jobs",
+        "label": "Emplois Diplômés"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5489684335?utm_medium=api&utm_source=ffad063d"
+    },
+    {
+      "contract_time": "full_time",
+      "title": "STAGE – Informatique / Gestion de stock– F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-10-21T17:53:59Z",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Unknown",
+        "tag": "unknown"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5936834580?utm_medium=api&utm_source=ffad063d",
+      "id": "5936834580",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Thales"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France"
+        ],
+        "display_name": "France"
+      },
+      "description": "Lieu : Toulouse, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkzNjgzNDU4MCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.vIyyp4YC-wPxFlnbVbpcdwGW-y40Y0bycflCQ33Vz88"
+    },
+    {
+      "redirect_url": "https://www.adzuna.fr/details/5935590607?utm_medium=api&utm_source=ffad063d",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5935590607",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France"
+        ],
+        "display_name": "France"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Thales"
+      },
+      "description": "Lieu : Toulouse, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTM1NTkwNjA3In0.7ePD3k9oPMrZ9jbnO_xeFgSV0ajSAhuQUyjP2623LZg",
+      "title": "Stage – Informatique / Data Scientist– F/H",
+      "contract_time": "full_time",
+      "salary_is_predicted": "0",
+      "created": "2026-10-20T18:41:18Z"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk0NDEzMzU5MCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.R5HoyiGgmGKapvuhjdb-DolfOclx4WtihnSTctvKROA",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Groupe Poisson"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Ile-de-France",
+          "Seine-et-Marne"
+        ],
+        "display_name": "Seine-et-Marne, Ile-de-France",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "Emplois Informatique"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5944133590?utm_medium=api&utm_source=ffad063d",
+      "latitude": 48.66808,
+      "salary_max": 4,
+      "salary_is_predicted": "0",
+      "description": "Le stagiaire interviendra au sein de la DSI et participera aux missions suivantes : Support & relation utilisateurs - Prise en charge des tickets (diagnostic, résolution, suivi) - Support niveau 1 et 2 sur postes Windows et périphériques - Assistance Microsoft 365 (Outlook, Teams, SharePoint, gestion des comptes) - Participation à l'amélioration des procédures et documentations internes - Développement du sens du service et de la satisfaction utilisateur Infrastructure & environnement SI - Déco…",
+      "longitude": 2.835798,
+      "id": "5944133590",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 4,
+      "created": "2026-10-28T06:33:36Z",
+      "contract_time": "full_time",
+      "title": "Offre de stage - Informatique Support & Systèmes (H/F)"
+    },
+    {
+      "redirect_url": "https://www.adzuna.fr/details/5957679831?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "travel-jobs",
+        "label": "Emplois Voyages"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5957679831",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
+        "area": [
+          "France",
+          "Provence-Alpes-Côte d'Azur",
+          "Bouches-du-Rhône"
+        ]
+      },
+      "longitude": 5.09542,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Forums Talents Handicap"
+      },
+      "contract_type": "permanent",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTU3Njc5ODMxIn0.vIl9kZmS-jXu3pbAnOHNEXfSYrlpducaEcqVvhfzFbc",
+      "description": "Nous recherchons pour la société Intercontrôle, basée à Cadarache (13), un(e) stagiaire Ingénieur(e) à dominante informatique et/ou gestion de projet pour une durée de 6 mois à partir de février 2027. Intercontrôle développe et exploite des solutions technologiques sur mesure adaptées à des marchés actuels ou futurs de contrôles de composants. Ces solutions sont des systèmes intégrés composés de modules mécaniques, électrotechniques, électroniques et logiciels. Intercontrôle souhaite fiabiliser…",
+      "title": "Stage - Informatique / Gestion de projet F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-11-08T05:31:58Z",
+      "latitude": 43.533738
+    },
+    {
+      "id": "5943890652",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "Emplois Industrie et Construction",
+        "tag": "trade-construction-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5943890652?utm_medium=api&utm_source=ffad063d",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk0Mzg5MDY1MiIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.yGNB1nMX38WSIOR2B99NV2dEIkWNJ-EF4rU6PfHlTBA",
+      "description": "Fort de plus de 50 ans d'expérience, le Groupe Poisson propose une offre multi-métiers allant de la location et maintenance de matériels TP aux travaux de génie civil, terrassement et VRD, en passant par l'intérim spécialisé et le recyclage de matériaux. Présent sur 3 continents, le Groupe répond à des besoins variés grâce à ses PME complémentaires. Description du poste et Missions Le stagiaire interviendra au sein de la DSI et participera aux missions suivantes : Support & relation utilisateur…",
+      "company": {
+        "display_name": "Groupe Poisson",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France"
+        ],
+        "display_name": "France"
+      },
+      "salary_is_predicted": "0",
+      "contract_time": "full_time",
+      "title": "Offre de stage - Informatique Support & Systèmes (H/F)",
+      "created": "2026-10-28T02:38:01Z"
+    },
+    {
+      "redirect_url": "https://www.adzuna.fr/details/5955694255?utm_medium=api&utm_source=ffad063d",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "id": "5955694255",
+      "location": {
+        "area": [
+          "France",
+          "Provence-Alpes-Côte d'Azur",
+          "Bouches-du-Rhône"
+        ],
+        "display_name": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": 5.09542,
+      "company": {
+        "display_name": "Framatome",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Framatome recherche actuellement des profils : Nous recherchons pour la société Intercontrôle, basée à Cadarache (13), un(e) stagiaire Ingénieur(e) à dominante informatique et/ou gestion de projet pour une durée de 6 mois à partir de fé…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTU1Njk0MjU1In0.VzcY4frpKqY66za3BSs1nPHPNwwwTT_Sxect54vDrcg",
+      "title": "Stage - Informatique / Gestion de projet F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-11-06T14:06:40Z",
+      "latitude": 43.533738
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1NDI2MTc1NiIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.T3UscIFMLG4AwzB5QAgWLvUS22E-nBTYnufjKzquTU0",
+      "description": "Nous recherchons un ou une stagiaire pour prendre en main la gestion des équipements de nos salariés et de notre parc informatique. Vos missions Inventorier le matériel informatique et réviser les PC des salariés Apporter une première assistance aux utilisateurs en lien avec le prestataire informatique Gérer le parc de téléphones et de chargeurs : inventaire, remise, restitution, pannes Suivre les clés de bureaux, encoder les bips d'accès et gérer les codes d'alarme Rédiger des guides de foncti…",
+      "contract_type": "contract",
+      "longitude": 2.25651,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "LA CANOPEE GCSMS"
+      },
+      "location": {
+        "display_name": "Courbevoie, Nanterre",
+        "area": [
+          "France",
+          "Ile-de-France",
+          "Hauts-de-Seine",
+          "Nanterre",
+          "Courbevoie"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5954261756",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "other-general-jobs",
+        "label": "Emplois Autres/Général"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5954261756?utm_medium=api&utm_source=ffad063d",
+      "latitude": 48.89683,
+      "created": "2026-11-05T14:05:51Z",
+      "salary_is_predicted": "0",
+      "title": "Stage Informatique, accès et téléphonie F/H"
+    },
+    {
+      "contract_type": "contract",
+      "description": "Le poste de Stage informatique : numérisation d'un atelier de production F/H Au sein de la Direction Ingénierie, vous êtes intégré(e) au service « Antennes » en charge de concevoir, développer, qualifier et produire des antennes pour les systèmes de défense et plateformes. Objectif de votre stage : Numériser un atelier de production. Grâce à vos compétences, vous : - Contribuez à la digitalisation des rituels existants (mise en place de supports numériques, outils, automatisations simples) ; - …",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1NzQxNDA0NzM4In0.9cBZy6Vzlnx5vZS6x8dMqbmDzJ9uPucEttMbATtZ3q8",
+      "location": {
+        "area": [
+          "France",
+          "Centre",
+          "Cher",
+          "Bourges",
+          "Les Aix-d'Angillon"
+        ],
+        "display_name": "Les Aix-d'Angillon, Bourges",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 2.51669,
+      "id": "5741404738",
+      "redirect_url": "https://www.adzuna.fr/details/5741404738?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 47.08407,
+      "created": "2026-05-26T21:58:35Z",
+      "salary_is_predicted": "0",
+      "title": "Stage informatique : numérisation d'un atelier de production F/H"
+    },
+    {
+      "created": "2026-09-11T05:47:29Z",
+      "latitude": 47.10191,
+      "title": "Stage informatique : numérisation d'un atelier de production F/H",
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Saint-Doulchard, Bourges",
+        "area": [
+          "France",
+          "Centre",
+          "Cher",
+          "Bourges",
+          "Saint-Doulchard"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": 2.28387,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "MBDA"
+      },
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTg3OTI0NzQwOSIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.g46mnGAUitfHz4VgBv1MZZ8PqRh_rIggqidYzzCcluk",
+      "description": "Le poste de Stage informatique : numérisation d'un atelier de production F/H Au sein de la Direction Ingénierie, vous êtes intégré(e) au service « Antennes » en charge de concevoir, développer, qualifier et produire des antennes pour les systèmes de défense et plateformes. Objectif de votre stage : Numériser un atelier de production. Grâce à vos compétences, vous : - Contribuez à la digitalisation des rituels existants (mise en place de supports numériques, outils, automatisations simples) ; - …",
+      "redirect_url": "https://www.adzuna.fr/details/5879247409?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5879247409"
+    },
+    {
+      "latitude": 46.93551,
+      "created": "2026-05-26T21:58:35Z",
+      "salary_is_predicted": "0",
+      "title": "Stage informatique : numérisation d'un atelier de production F/H",
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1NzQxNDA0NzQwIn0.CzmPIkz3dWGpo3r7yxPwPGhg1OlJhH6050uIBFGLn4E",
+      "description": "Le poste de Stage informatique : numérisation d'un atelier de production F/H Au sein de la Direction Ingénierie, vous êtes intégré(e) au service « Antennes » en charge de concevoir, développer, qualifier et produire des antennes pour les systèmes de défense et plateformes. Objectif de votre stage : Numériser un atelier de production. Grâce à vos compétences, vous : - Contribuez à la digitalisation des rituels existants (mise en place de supports numériques, outils, automatisations simples) ; - …",
+      "location": {
+        "display_name": "Saint-Florent-sur-Cher, Bourges",
+        "area": [
+          "France",
+          "Centre-Val-de-Loire",
+          "Cher",
+          "Bourges",
+          "Saint-Florent-sur-Cher"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 2.26858,
+      "id": "5741404740",
+      "redirect_url": "https://www.adzuna.fr/details/5741404740?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "description": "Le poste de Stage informatique : numérisation d'un atelier de production F/H Au sein de la Direction Ingénierie, vous êtes intégré(e) au service « Antennes » en charge de concevoir, développer, qualifier et produire des antennes pour les systèmes de défense et plateformes. Objectif de votre stage : Numériser un atelier de production. Grâce à vos compétences, vous : - Contribuez à la digitalisation des rituels existants (mise en place de supports numériques, outils, automatisations simples) ; - …",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk0MDA0NDI4NCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.kjO0YtQ3Yw5gqAAdflKAUs2rdfG18enk6ZgtYcm0UQs",
+      "contract_type": "contract",
+      "longitude": 2.32386,
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Centre",
+          "Cher"
+        ],
+        "display_name": "Cher, Centre",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5940044284",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5940044284?utm_medium=api&utm_source=ffad063d",
+      "latitude": 47.009047,
+      "created": "2026-10-24T06:45:39Z",
+      "salary_is_predicted": "0",
+      "title": "Stage informatique : numérisation d'un atelier de production F/H"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Stellantis"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "France",
+        "area": [
+          "France"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwMjkyMDM4MyIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.huqiJBVXiKz2A2mys1BkGaJ1IxDvnFAPwOPNVGS6bwY",
+      "description": "Informations générales Entité de rattachement Nous rejoindre, c'est intégrer une entreprise d'envergure mondiale. Mû par la recherche permanente de l'innovation et de l'excellence, pionnier et leader des technologies propres et de la mobilité durable, le Groupe entend rester à la pointe des grandes tendances qui font bouger le monde. Fort de son efficience, de son agilité et de son esprit d'équipe, le Groupe fait preuve d'exigence et d'audace pour définir la mobilité de demain. Pour réussir ces…",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5902920383?utm_medium=api&utm_source=ffad063d",
+      "id": "5902920383",
+      "created": "2026-09-29T18:01:30Z",
+      "title": "STAGE : Développeur informatique",
+      "salary_is_predicted": "0"
+    },
+    {
+      "description": "Informations générales Entité de rattachement Nous rejoindre, c'est intégrer une entreprise d'envergure mondiale. Mû par la recherche permanente de l'innovation et de l'excellence, pionnier et leader des technologies propres et de la mobilité durable, le Groupe entend rester à la pointe des grandes tendances qui font bouger le monde. Fort de son efficience, de son agilité et de son esprit d'équipe, le Groupe fait preuve d'exigence et d'audace pour définir la mobilité de demain. Pour réussir ces…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwNDAzMzg5MiIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.hDe6n8m72_LgGiKBxn67uyynKT3kakc9GJt8E1NXFHA",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "France",
+        "area": [
+          "France"
+        ]
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Stellantis"
+      },
+      "id": "5904033892",
+      "redirect_url": "https://www.adzuna.fr/details/5904033892?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-09-30T17:37:57Z",
+      "salary_is_predicted": "0",
+      "title": "STAGE : Développeur informatique"
+    },
+    {
+      "id": "5902920548",
+      "redirect_url": "https://www.adzuna.fr/details/5902920548?utm_medium=api&utm_source=ffad063d",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTAyOTIwNTQ4In0.rKuJ40xhM8e4P-_bEBzbkkAOgFwj2ju8Rim2a-YJL14",
+      "description": "Informations générales Entité de rattachement Nous rejoindre, c'est intégrer une entreprise d'envergure mondiale. Mû par la recherche permanente de l'innovation et de l'excellence, pionnier et leader des technologies propres et de la mobilité durable, le Groupe entend rester à la pointe des grandes tendances qui font bouger le monde. Fort de son efficience, de son agilité et de son esprit d'équipe, le Groupe fait preuve d'exigence et d'audace pour définir la mobilité de demain. Pour réussir ces…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "France",
+        "area": [
+          "France"
+        ]
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Stellantis"
+      },
+      "salary_is_predicted": "0",
+      "title": "Stage : développeur informatique",
+      "created": "2026-09-29T18:01:48Z"
+    },
+    {
+      "created": "2026-09-29T17:59:14Z",
+      "title": "Stage : Développeur informatique",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "France"
+        ],
+        "display_name": "France",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Stellantis"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTAyOTE4ODMxIn0.lTyWkfk361eu4VWbJxAzpf1bawxTkQMA-X5k4kxZKMI",
+      "description": "Informations générales Entité de rattachement Nous rejoindre, c'est intégrer une entreprise d'envergure mondiale. Mû par la recherche permanente de l'innovation et de l'excellence, pionnier et leader des technologies propres et de la mobilité durable, le Groupe entend rester à la pointe des grandes tendances qui font bouger le monde. Fort de son efficience, de son agilité et de son esprit d'équipe, le Groupe fait preuve d'exigence et d'audace pour définir la mobilité de demain. Pour réussir ces…",
+      "redirect_url": "https://www.adzuna.fr/details/5902918831?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5902918831"
+    },
+    {
+      "salary_is_predicted": "0",
+      "title": "Stage electronique/informatique",
+      "latitude": 48.75135,
+      "created": "2026-11-04T17:29:55Z",
+      "id": "5953166839",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5953166839?utm_medium=api&utm_source=ffad063d",
+      "description": "Headquartered in Lowell, Massachusetts, MACOM is certified to the ISO9001 international quality standard and ISO14001 environmental management standard. MACOM has multiple design centers, Si, GaAs and InP fabrication, manufacturing, assembly and test, and operational facilities throughout North America, Europe, Asia and Australia. In addition, MACOM offers foundry services that represents a key core competency within our business. The foundry provides access to, and control of our broad range o…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTUzMTY2ODM5In0.tjKR17o9VEZr1KeAXwFR7xWSi9xVVnbRpmidPC-w8yk",
+      "company": {
+        "display_name": "MACOM",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 2.48816,
+      "location": {
+        "display_name": "Boissy-Saint-Léger, Créteil",
+        "area": [
+          "France",
+          "Ile-de-France",
+          "Val-de-Marne",
+          "Créteil",
+          "Boissy-Saint-Léger"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      }
+    },
+    {
+      "title": "Stage : Stage Informatique - conception & développement logiciel H/F",
+      "salary_is_predicted": "0",
+      "created": "2025-11-11T19:49:57Z",
+      "latitude": 48.85309,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "graduate-jobs",
+        "label": "Emplois Diplômés",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5491034914?utm_medium=api&utm_source=ffad063d",
+      "id": "5491034914",
+      "longitude": 2.24876,
+      "company": {
+        "display_name": "Trekea Sas",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Ile-de-France",
+          "Hauts-de-Seine",
+          "Boulogne-Billancourt",
+          "Saint-Cloud"
+        ],
+        "display_name": "Saint-Cloud, Boulogne-Billancourt"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTQ5MTAzNDkxNCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.usG7UMgNyX65ucAisW8TnXH8YL8_6HVUfCV42DU6Bxs",
+      "description": "Trekea conçoit « FieldLogs », une plateforme Cloud, Mobile et Wearable ouverte permettant de numériser un large éventail de processus d'entreprise (Aviation, Pétrole & Gaz, Robotique, etc.). Nous sommes une PME basée à Paris 75116 France et aux Etats-Unis. Nos innovations high-techs dans les nouvelles technologies sont ce qui nous fait gagner ! Nous connaissons une forte croissance à l'international. Venez nous voir sur www.fieldlogs.com Nous recherchons, pour plusieurs domaines d’activités et …",
+      "contract_type": "contract"
+    },
+    {
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1NDg4NzI2MTM1In0.jJ1fSQcWvQzV5mQvB0NXORb9-3Pt-YFb1C-2XAdj3QE",
+      "description": "Trekea conçoit « FieldLogs », une plateforme Cloud, Mobile et Wearable ouverte permettant de numériser un large éventail de processus d'entreprise (Aviation, Pétrole & Gaz, Robotique, etc.). Nous sommes une PME basée à Paris 75116 France et aux Etats-Unis. Nos innovations high-techs dans les nouvelles technologies sont ce qui nous fait gagner ! Nous connaissons une forte croissance à l'international. Venez nous voir sur www.fieldlogs.com Nous recherchons, pour plusieurs domaines d’activités et …",
+      "location": {
+        "display_name": "Saint-Cloud, Boulogne-Billancourt",
+        "area": [
+          "France",
+          "Ile-de-France",
+          "Hauts-de-Seine",
+          "Boulogne-Billancourt",
+          "Saint-Cloud"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "display_name": "Trekea Sas",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 2.24876,
+      "id": "5488726135",
+      "redirect_url": "https://www.adzuna.fr/details/5488726135?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "graduate-jobs",
+        "label": "Emplois Diplômés"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "latitude": 48.85309,
+      "created": "2025-11-09T19:42:34Z",
+      "salary_is_predicted": "0",
+      "title": "Stage : Stage Informatique - conception & développement logiciel H/F"
+    },
+    {
+      "latitude": 45.76749,
+      "created": "2025-11-10T19:47:23Z",
+      "salary_is_predicted": "0",
+      "title": "Stage : Stage Informatique - conception & développement logiciel H/F",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTQ4OTY4NDMzMyIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.shus6VrExIB6xkTJvg3wktSGk_lWB4WaY3vLWFK-wTw",
+      "description": "OFFRE DE STAGE DÉVELOPPEUR APPLICATION MOBILE MULTIPLATEFORMES Qui sommes-nous ? New Day développe et commercialise des applications mobiles multiplateformes de coaching/bien-être. Nous créons « NewDay », notre espace de partage, et de développement humain. Cette application ludique, positive et riche en contenus a pour ambition de devenir une référence en auto- coaching personnel. Les sujets de développement personnel, bien-être, coaching t’intéressent, et tu as envie de donner une forme ergon…",
+      "contract_type": "contract",
+      "longitude": 4.83433,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "NewDay"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Rhône",
+          "Lyon",
+          "1er-Arrondissement"
+        ],
+        "display_name": "1er-Arrondissement, Lyon"
+      },
+      "id": "5489684333",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "Emplois Diplômés",
+        "tag": "graduate-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5489684333?utm_medium=api&utm_source=ffad063d"
+    },
+    {
+      "latitude": 48.78101,
+      "created": "2026-07-01T07:16:08Z",
+      "salary_is_predicted": "0",
+      "title": "Stage : Stage Informatique : Data Scientist Market F/H",
+      "description": "Votre environnement de travail Au sein de la direction Stratégie Groupe et plus particulièrement au sein du service « Marketing & Competitive Intelligence » en charge de la veille et l'analyse des données Marché . Objectif de votre stage : Contribuer à déployer une démarche Data autour de l'exploitation des données collectées par la veille marché. Votre quotidien Grâce à vos compétences, vous : · Contribuez à la construction de l'architecture technique d’un projet Data (le \"data stack\") ; · Con…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1NzgyOTA4NjIzIn0.HLuadw9h40sNdXV96dvn5Xb2fhSBaZxAa8sf7rnrFkw",
+      "contract_type": "contract",
+      "longitude": 2.26326,
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Ile-de-France",
+          "Hauts-de-Seine",
+          "Antony",
+          "Le Plessis-Robinson"
+        ],
+        "display_name": "Le Plessis-Robinson, Antony",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5782908623",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "graduate-jobs",
+        "label": "Emplois Diplômés"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5782908623?utm_medium=api&utm_source=ffad063d"
+    },
+    {
+      "created": "2026-10-31T06:59:15Z",
+      "latitude": 47.31752,
+      "contract_time": "full_time",
+      "title": "Stage Ingénieur Informatique",
+      "salary_is_predicted": "0",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Mistras France"
+      },
+      "longitude": -2.18823,
+      "location": {
+        "display_name": "Montoir-de-Bretagne, Saint-Nazaire",
+        "area": [
+          "France",
+          "Pays de la Loire",
+          "Loire-Atlantique",
+          "Saint-Nazaire",
+          "Montoir-de-Bretagne"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Dans le cadre de notre transformation digitale et du développement de nos outils internes, nous recherchons un(e) stagiaire Ingénieur Informatique. Vos missions Vous interviendrez sur des projets liés à la digitalisation de nos activités Qualité Sécurité Environnement (QSE) : - Développement et amélioration d'outils internes (applications QSE, outils de reporting, automatisation de process) - Participation à la conception de solutions logicielles adaptées aux besoins des équipes QSE - Analyse d…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTQ3NzA0Nzg4In0.fsFaakVB9hTGMJOKAggMZdASKHYIqh9RIAPL4fr0EN8",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Emplois Informatique",
+        "tag": "it-jobs"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5947704788?utm_medium=api&utm_source=ffad063d",
+      "id": "5947704788"
+    },
+    {
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-10-06T06:06:19Z",
+      "latitude": 47.10191,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5913343355?utm_medium=api&utm_source=ffad063d",
+      "id": "5913343355",
+      "longitude": 2.28387,
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Centre",
+          "Cher",
+          "Bourges",
+          "Saint-Doulchard"
+        ],
+        "display_name": "Saint-Doulchard, Bourges",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkxMzM0MzM1NSIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.x988F3c3pWZnTnnlpEZJYSl1luho5OZVUGPEsfOw53U",
+      "description": "Le poste de Stage Informatique : Exploitation de données de flux Supply Chain F/H Au sein de la Direction des Opérations, vous intégrez l'équipe en charge d'assurer l'approvisionnement de l'ensemble des produits répondant aux besoins de MBDA, tout en garantissant la performance et la capacité industrielle des fournisseurs. Objectif de votre stage : Analyser et optimiser l'exploitation des données liées à la gestion des flux. Grâce à vos compétences, vous : - Découvrez et exploitez les entrepôts…",
+      "contract_type": "contract"
+    },
+    {
+      "id": "5907124715",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5907124715?utm_medium=api&utm_source=ffad063d",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTA3MTI0NzE1In0.Nh2YSl7JLeyRsSXhAvFZX2wp-6emTZWbiB8ySa0cGwQ",
+      "description": "Le poste de Stage Informatique : Exploitation de données de flux Supply Chain F/H Au sein de la Direction des Opérations, vous intégrez l'équipe en charge d'assurer l'approvisionnement de l'ensemble des produits répondant aux besoins de MBDA, tout en garantissant la performance et la capacité industrielle des fournisseurs. Objectif de votre stage : Analyser et optimiser l'exploitation des données liées à la gestion des flux. Grâce à vos compétences, vous : - Découvrez et exploitez les entrepôts…",
+      "contract_type": "contract",
+      "longitude": 2.51669,
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Les Aix-d'Angillon, Bourges",
+        "area": [
+          "France",
+          "Centre",
+          "Cher",
+          "Bourges",
+          "Les Aix-d'Angillon"
+        ]
+      },
+      "salary_is_predicted": "0",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "latitude": 47.08407,
+      "created": "2026-10-02T05:50:58Z"
+    },
+    {
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-10-02T05:50:58Z",
+      "latitude": 46.93551,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5907124658?utm_medium=api&utm_source=ffad063d",
+      "id": "5907124658",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "MBDA"
+      },
+      "longitude": 2.26858,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Centre-Val-de-Loire",
+          "Cher",
+          "Bourges",
+          "Saint-Florent-sur-Cher"
+        ],
+        "display_name": "Saint-Florent-sur-Cher, Bourges"
+      },
+      "description": "Le poste de Stage Informatique : Exploitation de données de flux Supply Chain F/H Au sein de la Direction des Opérations, vous intégrez l'équipe en charge d'assurer l'approvisionnement de l'ensemble des produits répondant aux besoins de MBDA, tout en garantissant la performance et la capacité industrielle des fournisseurs. Objectif de votre stage : Analyser et optimiser l'exploitation des données liées à la gestion des flux. Grâce à vos compétences, vous : - Découvrez et exploitez les entrepôts…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwNzEyNDY1OCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.TU9vpsardY_nljEJfQUgoCuWXeNS8L_A37VXIVwMiLw",
+      "contract_type": "contract"
+    },
+    {
+      "salary_is_predicted": "0",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "latitude": 47.009047,
+      "created": "2026-10-02T05:50:58Z",
+      "id": "5907124601",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5907124601?utm_medium=api&utm_source=ffad063d",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTA3MTI0NjAxIn0.Y-SkQbygUaYUUCd2_6eUy0ytGXP-3z4yo_iNveqQaYY",
+      "description": "Le poste de Stage Informatique : Exploitation de données de flux Supply Chain F/H Au sein de la Direction des Opérations, vous intégrez l'équipe en charge d'assurer l'approvisionnement de l'ensemble des produits répondant aux besoins de MBDA, tout en garantissant la performance et la capacité industrielle des fournisseurs. Objectif de votre stage : Analyser et optimiser l'exploitation des données liées à la gestion des flux. Grâce à vos compétences, vous : - Découvrez et exploitez les entrepôts…",
+      "contract_type": "contract",
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 2.32386,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Cher, Centre",
+        "area": [
+          "France",
+          "Centre",
+          "Cher"
+        ]
+      }
+    },
+    {
+      "id": "5906482533",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5906482533?utm_medium=api&utm_source=ffad063d",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwNjQ4MjUzMyIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.-LJuz-MEKnIC5Od6fAY2_nFdlMl3NBRLmMtrPa880Qk",
+      "description": "Le poste de Stage Informatique : Exploitation de données de flux Supply Chain F/H Au sein de la Direction des Opérations, vous intégrez l'équipe en charge d'assurer l'approvisionnement de l'ensemble des produits répondant aux besoins de MBDA, tout en garantissant la performance et la capacité industrielle des fournisseurs. Objectif de votre stage : Analyser et optimiser l'exploitation des données liées à la gestion des flux. Grâce à vos compétences, vous : - Découvrez et exploitez les entrepôts…",
+      "contract_type": "contract",
+      "longitude": 2.29363,
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Centre",
+          "Cher",
+          "Bourges",
+          "Chârost"
+        ],
+        "display_name": "Chârost, Bourges"
+      },
+      "salary_is_predicted": "0",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "latitude": 47.01071,
+      "created": "2026-10-02T02:58:25Z"
+    },
+    {
+      "id": "5904142270",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/land/ad/5904142270?se=5jVlvkTd8RG2ju3U9MuxdQ&utm_medium=api&utm_source=ffad063d&v=B50F72EAFDE0BB7830B43A52EA075B7CA38AF3D2",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkwNDE0MjI3MCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.QAt0_ZUxCUdKZyq9-eNwsmkH6_CDAFz8VZS-XV6-hN0",
+      "description": "Description du poste : Dans le cadre du développement de nos activités V&V sur la technologie UNICORN (projet Backup HPC), les fonctionnalités proposées par Excel / Visio ne permettent pas d'automatiser des tâches souvent très chronophages. Afin de gagner du temps et de la fiabilité, nous recherchons un.e stagiaire développeur(se) Python et éventuellement VBA. Les principales missions seront : - Intégration dans le Framework Framatome des macros du fournisseur, - Ecriture de nouvelles macros, P…",
+      "longitude": 4.84891,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Direct Emploi"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "1er-Arrondissement, Lyon",
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Rhône",
+          "Lyon",
+          "1er-Arrondissement"
+        ]
+      },
+      "salary_is_predicted": "0",
+      "title": "Stage - Ingénieur Informatique - Développement macro - V&V F/H",
+      "latitude": 45.76043,
+      "created": "2026-09-30T19:19:47Z"
+    },
+    {
+      "salary_is_predicted": "0",
+      "title": "Stage - Ingénieur Informatique - Développement macro - V&V F/H",
+      "latitude": 46.22241,
+      "created": "2026-11-08T07:03:07Z",
+      "id": "5957772563",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Unknown",
+        "tag": "unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/land/ad/5957772563?se=5jVlvkTd8RG2ju3U9MuxdQ&utm_medium=api&utm_source=ffad063d&v=C77615DCE30061BAE3AF78AB65C64BF2557D1D65",
+      "description": "Description du poste : En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Framatome recherche actuellement des profils : Dans le cadre du développement de nos activités V&V sur la technologie UNICORN (projet Backup HPC), les fonctionnalités proposées par Excel / Visio ne permettent pas …",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1Nzc3MjU2MyIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.iN6I7sh7SkaQM9ZanrF4XQbXVNKRNyV1yka_MSwKOwM",
+      "company": {
+        "display_name": "Direct Emploi",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 5.86685,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Ain",
+          "Gex",
+          "Collonges"
+        ],
+        "display_name": "Collonges, Gex"
+      }
+    },
+    {
+      "latitude": 48.30406,
+      "created": "2026-11-09T08:24:41Z",
+      "salary_is_predicted": "0",
+      "title": "STAGE - Ingénieur en informatique développement ou H/F (Stage)",
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTU4OTA3OTM1In0.xYDK3sr8xstKjP1EDe4ITZZc1I56ksCJJRuQvI9K4C8",
+      "description": "Depuis plus de vingt ans, Thales déploie de façon proactive une politique affirmée en matière de responsabilité d’entreprise fondée sur les standards internationaux les plus élevés. Celle ci est en parfait accord avec la raison d’être que l’entreprise a adoptée en 2020, Construisons ensemble un avenir de confiance. À travers cette démarche, le Groupe répond aux demandes de ses clients, de ses collaborateurs, des investisseurs et des marchés financiers pour une entreprise toujours plus performan…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Mayenne, Pays de la Loire",
+        "area": [
+          "France",
+          "Pays de la Loire",
+          "Mayenne"
+        ]
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "THALES SA"
+      },
+      "longitude": -0.61829,
+      "id": "5958907935",
+      "redirect_url": "https://www.adzuna.fr/land/ad/5958907935?se=5jVlvkTd8RG2ju3U9MuxdQ&utm_medium=api&utm_source=ffad063d&v=8FABAA15D08FD4E01A778150CEB85F1F2AA34F6A",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "company": {
+        "display_name": "Safran",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "France",
+        "area": [
+          "France"
+        ]
+      },
+      "description": "STAGE - Informatique - Méthodes et Outils Engineering (H/F) F/H Détail de l'offre Informations générales Entité de rattachement Safran est un groupe international de haute technologie opérant dans les domaines de l'aéronautique (propulsion, équipements et intérieurs), de l'espace et de la défense. Sa mission : contribuer durablement à un monde plus sûr, où le transport aérien devient toujours plus respectueux de l'environnement, plus confortable et plus accessible. Implanté sur tous les contine…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkzMDEwMzIzOSIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.7a1JRqfVvFh7JS2JWHAG4yO6x4DvtLl8ZNTHVZbkRjo",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "Unknown",
+        "tag": "unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5930103239?utm_medium=api&utm_source=ffad063d",
+      "id": "5930103239",
+      "created": "2026-10-16T07:59:12Z",
+      "title": "STAGE - Informatique - Mthodes et Outils Engineering (H/F) F/H",
+      "salary_is_predicted": "0"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 7944,
+      "category": {
+        "tag": "unknown",
+        "label": "Unknown",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5935054598?utm_medium=api&utm_source=ffad063d",
+      "id": "5935054598",
+      "company": {
+        "display_name": "EDF",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Ain",
+          "Belley",
+          "Ambérieu-en-Bugey"
+        ],
+        "display_name": "Ambérieu-en-Bugey, Belley",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Vous souhaitez contribuer à un avenir énergétique responsable et bas carbone ? Vous recherchez des missions challengeantes dans une ambiance de travail agréable ? Vous voulez enrichir vos compétences et vivre une expérience professionnelle avec de vraies responsabilités ? En 2025, et pour la 6ème année consécutive, EDF est labellisée Happy Trainees. 90% des étudiants recommandent l’entreprise à l’issue de leur alternance ou de leur stage. N’hésitez pas à rejoindre nos équipes !  Votre environne…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTM1MDU0NTk4In0.R2R_UgsfCAuAKbUwZo6naxAzSRzP_LrcVet9q4RDVrE",
+      "contract_type": "contract",
+      "title": "Stage Informatique – Amélioration d'un outil de préparation des arrêts de tranche F/H",
+      "salary_is_predicted": "0",
+      "salary_max": 7944,
+      "created": "2026-10-20T05:13:14Z"
+    },
+    {
+      "id": "5938929471",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "graduate-jobs",
+        "label": "Emplois Diplômés"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5938929471?utm_medium=api&utm_source=ffad063d",
+      "description": "About the job A vos côtés, partout en France, depuis plus de 100 ans! Chez Danone, grandir, on y prend goût. C’est pourquoi nous sommes présents dans le quotidien des Français grâce à ses 26 marques de produits savoureux pour se faire plaisir tout en prenant soin de soi et des siens. Avec plus de 8 000 Danoners répartis sur 13 sites de productions, 7 entrepôts, 3 sièges et un centre de R&D, Danone travaille continuellement à l’élaboration et au développement de produits iconiques dans vos cuisi…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkzODkyOTQ3MSIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.MvK4QiB046p8xeurGEpjwLpWe35SeSmmop-ng-6nFfU",
+      "contract_type": "contract",
+      "longitude": 3.05217,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "DANONE"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Puy-de-Dôme",
+          "Clermont-Ferrand",
+          "Gerzat"
+        ],
+        "display_name": "Gerzat, Clermont-Ferrand",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_is_predicted": "0",
+      "title": "Stage : STAGE - Informatique Industrielle et Supervision – Mars 2027 - (H/F)",
+      "latitude": 45.82685,
+      "created": "2026-10-23T08:01:34Z"
+    },
+    {
+      "created": "2026-11-07T11:08:15Z",
+      "latitude": 43.60436,
+      "title": "STAGE - Ingénieur informatique industrielle Environnement essais -F/H",
+      "salary_is_predicted": "0",
+      "longitude": 1.44295,
+      "company": {
+        "display_name": "THALES",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Occitanie",
+          "Haute-Garonne",
+          "Toulouse"
+        ],
+        "display_name": "Toulouse, Haute-Garonne"
+      },
+      "description": "Lieu : Toulouse, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1NjgwMTgzMSIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.xrn4IktJKTc0-NHyksinhZN2Zr5l9CyVgGk9Xx4yUNY",
+      "contract_type": "contract",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Unknown",
+        "tag": "unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/details/5956801831?utm_medium=api&utm_source=ffad063d",
+      "id": "5956801831"
+    },
+    {
+      "redirect_url": "https://www.adzuna.fr/details/5931777536?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "tag": "graduate-jobs",
+        "label": "Emplois Diplômés",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5931777536",
+      "location": {
+        "area": [
+          "France",
+          "Hauts-De-France",
+          "Somme",
+          "Abbeville",
+          "Rue"
+        ],
+        "display_name": "Rue, Abbeville",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Safran"
+      },
+      "longitude": 1.84983,
+      "contract_type": "contract",
+      "description": "STAGE - Informatique – Méthodes et Outils Engineering (H/F) F/H Détail de l'offre Informations générales Entité de rattachement Safran est un groupe international de haute technologie opérant dans les domaines de l'aéronautique (propulsion, équipements et intérieurs), de l'espace et de la défense. Sa mission : contribuer durablement à un monde plus sûr, où le transport aérien devient toujours plus respectueux de l'environnement, plus confortable et plus accessible. Implanté sur tous les contine…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkzMTc3NzUzNiIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.aUvh_TG0Bole5ONGtU40hLt15lf8lbhVODLTSJbak6E",
+      "title": "Stage : STAGE - Informatique – Méthodes et Outils Engineering (H/F) F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-10-17T08:01:09Z",
+      "latitude": 50.3346
+    },
+    {
+      "latitude": 47.08289,
+      "created": "2026-11-02T03:26:26Z",
+      "salary_is_predicted": "0",
+      "title": "Stage Informatique : Développement et déploiement d'un démonstrateur des métiers du test F/H",
+      "contract_type": "contract",
+      "description": "Stage Informatique : Développement et déploiement d'un démonstrateur des métiers du test F/H Votre environnement de travail Au sein de la Direction des Opérations , vous intégrez l'équipe en charge de la création de logiciels de tests permettant de tester l'ensemble des produits MBDA. Objectif de votre stage : Réaliser une étude et développer un démonstrateur. Votre quotidien Grâce à vos compétences, vous : Réalisez une étude d'antériorité des développements passés et découvrez l'architecture g…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTUwMDMwNjkzIn0.oaSdW_hFo54z8Ev5pxx-ueeUby6TibQ4Z5N9gc0UI8c",
+      "location": {
+        "display_name": "Bourges, Cher",
+        "area": [
+          "France",
+          "Centre",
+          "Cher",
+          "Bourges"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "company": {
+        "display_name": "MBDA Missile Systems",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "longitude": 2.39658,
+      "id": "5950030693",
+      "redirect_url": "https://www.adzuna.fr/details/5950030693?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "label": "Emplois Diplômés",
+        "tag": "graduate-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4MjkwODQ0OCIsInMiOiI1alZsdmtUZDhSRzJqdTNVOU11eGRRIn0.4bKY-C9ee4rPRa6QXcDKBTySUg-ARkHBHXwHJoKRa-s",
+      "description": "Votre environnement de travail Au sein de la Direction des Opérations , vous êtes intégré(e) au pôle « Affaires » en charge de piloter les affaires de l’entité PMEE « Production Mécanique et Equipements Électromécaniques » afin d’assurer la livraison des pièces auprès des clients. Intégrez la Direction qui, tout au long du cycle de développement, conçoit, fabrique et teste nos systèmes de missiles, ainsi que les équipements associés ! Objectif de votre stage : Structurer les bases de données et…",
+      "contract_type": "contract",
+      "longitude": 2.32386,
+      "company": {
+        "display_name": "MBDA",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "location": {
+        "area": [
+          "France",
+          "Centre",
+          "Cher"
+        ],
+        "display_name": "Cher, Centre",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "id": "5782908448",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Emplois Diplômés",
+        "tag": "graduate-jobs"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5782908448?utm_medium=api&utm_source=ffad063d",
+      "latitude": 47.009047,
+      "created": "2026-07-01T07:16:08Z",
+      "salary_is_predicted": "0",
+      "title": "Stage : Stage Informatique : exploitation de bases de données issues d’un ERP F/H"
+    },
+    {
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Unknown",
+        "tag": "unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.fr/land/ad/5899849005?se=5jVlvkTd8RG2ju3U9MuxdQ&utm_medium=api&utm_source=ffad063d&v=744D3A7DB998E0A2979EC2F6B7B5FE2B560F7206",
+      "id": "5899849005",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "THALES SA"
+      },
+      "longitude": 4.37258,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "France",
+          "Auvergne-Rhône-Alpes",
+          "Loire",
+          "Saint-Etienne",
+          "Saint-Etienne-Nord-Est-2"
+        ],
+        "display_name": "Saint-Etienne-Nord-Est-2, Saint-Etienne"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1ODk5ODQ5MDA1In0.A8L87dyflBdzIHG-cHWyQLtELf_mz_l0IKkGM30Rw8g",
+      "description": "Depuis plus de vingt ans, Thales déploie de façon proactive une politique affirmée en matière de responsabilité d’entreprise fondée sur les standards internationaux les plus élevés. Celle ci est en parfait accord avec la raison d’être que l’entreprise a adoptée en 2020, Construisons ensemble un avenir de confiance. À travers cette démarche, le Groupe répond aux demandes de ses clients, de ses collaborateurs, des investisseurs et des marchés financiers pour une entreprise toujours plus performan…",
+      "contract_type": "contract",
+      "title": "STAGE - Ingénieur - Informatique Industrielle - F/ H/F (Stage)",
+      "salary_is_predicted": "0",
+      "created": "2026-09-26T17:47:02Z",
+      "latitude": 45.52896
+    },
+    {
+      "title": "STAGE – Ingénieur informatique quantique | Traitement de données spatiales – F/H",
+      "salary_is_predicted": "0",
+      "created": "2026-11-07T11:01:21Z",
+      "latitude": 43.60436,
+      "redirect_url": "https://www.adzuna.fr/details/5956767450?utm_medium=api&utm_source=ffad063d",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "Unknown",
+        "tag": "unknown"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "id": "5956767450",
+      "location": {
+        "area": [
+          "France",
+          "Occitanie",
+          "Haute-Garonne",
+          "Toulouse"
+        ],
+        "display_name": "Toulouse, Haute-Garonne",
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "longitude": 1.44295,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "THALES"
+      },
+      "contract_type": "contract",
+      "description": "Lieu : Toulouse, France Construisons ensemble un avenir de confiance Thales est un leader mondial des hautes technologies spécialisé dans trois secteurs d'activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l'environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d'euros par an en Recherche & Développement, notamment dans des domaines clés de l'innovation tels…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTU2NzY3NDUwIn0.iVOb3addS2s70Lop0ysdcAToOtUyUqqdXB8nwG0xsVA"
+    },
+    {
+      "salary_is_predicted": "0",
+      "title": "Stage Informatique chez Air France – 6 mois (Master / Ecole d'Ingénieur) F/H",
+      "latitude": 43.60436,
+      "created": "2026-09-27T17:45:31Z",
+      "id": "5900730262",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "unknown",
+        "label": "Unknown"
+      },
+      "redirect_url": "https://www.adzuna.fr/details/5900730262?utm_medium=api&utm_source=ffad063d",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiNWpWbHZrVGQ4UkcyanUzVTlNdXhkUSIsImkiOiI1OTAwNzMwMjYyIn0.lDAYVpJ5eM-ARBRpdSxNgKlkh0-IWW0bRKnuI2hjjzg",
+      "description": "Informations générales Entité de rattachement Avec le premier réseau long-courrier au départ de l'Europe, le groupe Air France /KLM est un acteur majeur du transport aérien mondial. Ses principaux métiers sont le transport aérien de passagers, de fret et la maintenance aéronautique. Référence 2026-25500 Intitulé du poste Stage Informatique chez Air France – 6 mois (Master / Ecole d'Ingénieur) F/H Métier Systèmes d'informations - Développement Présentation du contexte  Envie de décoller vers un …",
+      "longitude": 1.44295,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Air France"
+      },
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Toulouse, Haute-Garonne",
+        "area": [
+          "France",
+          "Occitanie",
+          "Haute-Garonne",
+          "Toulouse"
+        ]
+      }
+    }
+  ]
+}
