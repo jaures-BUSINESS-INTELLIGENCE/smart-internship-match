@@ -18,7 +18,7 @@ def load_profile(path="data/profile/my_skills.csv"):
 
 
 # Synonymes sûrs (abréviations seulement), en minuscules. Vide pour l'instant.
-ALIASES = {}
+ALIASES = {"ml": "machine learning"}
 
 # Règle d'éligibilité
 MIN_COVERAGE = 0.75         # couverture minimale
