@@ -55,3 +55,54 @@ def call_ollama(prompt, retries=3, backoff=5):
                 OLLAMA_URL,
                 proxies={"http": None, "https": None},
                 json={"model": MODEL, "prompt": prompt, "stream": False,
+                      "options": {"temperature": 0.2}},
+                timeout=(10, READ_TIMEOUT),
+            )
+            resp.raise_for_status()
+            text = resp.json()["response"]
+            text = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL)
+            return text.strip()
+        except Exception as e:
+            last_error = e
+            print(f"  Tentative {attempt}/{retries} échouée : {e}")
+            if attempt < retries:
+                time.sleep(backoff)
+    raise RuntimeError(f"Ollama injoignable après {retries} tentatives") from last_error
+
+
+def main():
+    profile = load_profile()
+    with open("data/offers/matches_all_local.json", encoding="utf-8") as f:
+        data = json.load(f)
+
+    candidates = [o for o in data["offers"] if o["coverage"] >= MIN_COVERAGE][:TOP_N]
+    print(f"Brouillons {VERSION} pour {len(candidates)} offres sur {data['n_offers']} "
+          f"(couverture >= {MIN_COVERAGE:.0%}, top {TOP_N})")
+
+    os.makedirs("output/cv_drafts", exist_ok=True)
+    for offer in candidates:
+        evidence = {s: profile[s]["evidence"] for s in offer["matched"] if s in profile}
+        matched_levels = ", ".join(
+            f"{s} ({LEVEL_LABELS[profile[s]['level']]})" for s in offer["matched"] if s in profile
+        )
+        prompt = PROMPT_TEMPLATE.format(
+            title=offer["title"],
+            company=offer["company"] or "cette entreprise",
+            responsibilities=", ".join(offer["responsibilities"]) or "non precisees",
+            matched_levels=matched_levels,
+            evidence=json.dumps(evidence, ensure_ascii=False),
+            gaps=", ".join(offer["gaps"]) or "aucune",
+        )
+        print(f"  Rédaction : {offer['title']} @ {offer['company']}...")
+        paragraph = call_ollama(prompt)
+        out_path = f"output/cv_drafts/offer_{offer['id']}_{VERSION}.txt"
+        with open(out_path, "w", encoding="utf-8") as f:
+            f.write(f"Offre : {offer['title']} @ {offer['company']}\n\n{paragraph}\n")
+        print(f"    -> {out_path}")
+
+    print("\nRappel : output/cv_drafts/ est ignoré par Git. Ce sont des brouillons "
+          "personnels : relis-les et corrige-les toi-même, ne les committe jamais.")
+
+
+if __name__ == "__main__":
+    main()
