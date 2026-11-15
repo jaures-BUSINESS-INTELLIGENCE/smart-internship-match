@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Internship Match – Tableau de bord</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#ffffff; --text:#1c2430; --muted:#5b6678; --ok:#2a7f62;
+          --neutral:#aab3c0; --warn:#c8782a; --line:#dde2ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12161c; --card:#1b212b; --text:#e8ecf2; --muted:#9aa5b5; --ok:#4cc4a0;
+            --neutral:#4a5568; --warn:#e8a15c; --line:#2c3441; }
+  }
+  body { margin:0; font-family:system-ui, sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width:900px; margin:0 auto; padding:24px 16px; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 12px; }
+  .muted { color:var(--muted); font-size:.9rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px;
+          padding:16px; margin-bottom:16px; }
+  .big { font-size:3rem; font-weight:700; line-height:1; }
+  .decision { color:var(--muted); font-size:.9rem; margin-top:8px; }
+  .note { border-left:4px solid var(--warn); padding:8px 12px; background:var(--card);
+          border-radius:4px; margin:16px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Smart Internship Match</h1>
+  <p class="muted" id="status">Chargement…</p>
+
+  <div class="note">
+    <strong>À lire avant les chiffres.</strong> Adzuna ne fournit que les 500 premiers
+    caractères de chaque annonce : peu d'offres contiennent des compétences exploitables.
+    Les chiffres ci-dessous sont donc des tendances, pas des preuves.
+  </div>
+
+  <h2>1. Santé du pipeline</h2>
+
+  <div class="card">
+    <h3>Offres évaluables</h3>
+    <div class="big" id="kpi-evaluable">–</div>
+    <p class="muted">Offres où au moins une compétence a pu être extraite du texte.</p>
+    <p class="decision">Décision : si ce chiffre est bas, changer de source ou de mots de
+      recherche avant de se fier au classement.</p>
+  </div>
+
+  <div class="card">
+    <h3>Offres collectées par mot de recherche</h3>
+    <canvas id="chart-terms" height="120" role="img"
+      aria-label="Offres évaluables et non évaluables par mot de recherche"></canvas>
+    <p class="decision">Décision : garder les mots de recherche qui donnent le plus d'offres
+      évaluables.</p>
+  </div>
+
+  <!-- 2. Efficacité de la recherche : à ajouter -->
+  <!-- 3. Résultat et qualité : à ajouter -->
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+fetch('data/dashboard.json')
+  .then(r => r.json())
+  .then(render)
+  .catch(err => {
+    document.getElementById('status').textContent = 'Impossible de charger les données : ' + err;
+  });
+
+function render(d) {
+  const css = getComputedStyle(document.documentElement);
+  const color = name => css.getPropertyValue(name).trim();
+  Chart.defaults.color = color('--muted');
+  Chart.defaults.borderColor = color('--line');
+
+  document.getElementById('status').textContent =
+    'Données calculées le ' + d.generated_at.slice(0, 10) + ' · Source : ' + d.source;
+
+  const p = d.pipeline;
+  document.getElementById('kpi-evaluable').textContent = p.n_evaluable + ' / ' + p.n_offers;
+
+  const terms = Object.keys(p.by_search_term);
+  new Chart(document.getElementById('chart-terms'), {
+    type: 'bar',
+    data: {
+      labels: terms,
+      datasets: [
+        { label: 'Évaluables',
+          data: terms.map(t => p.by_search_term[t].evaluable),
+          backgroundColor: color('--ok') },
+        { label: 'Non évaluables',
+          data: terms.map(t => p.by_search_term[t].total - p.by_search_term[t].evaluable),
+          backgroundColor: color('--neutral') }
+      ]
+    },
+    options: {
+      indexAxis: 'y',
+      scales: {
+        x: { stacked: true, title: { display: true, text: "Nombre d'offres" } },
+        y: { stacked: true }
+      },
+      plugins: { legend: { position: 'bottom' } }
+    }
+  });
+}
+</script>
+</body>
+</html>
