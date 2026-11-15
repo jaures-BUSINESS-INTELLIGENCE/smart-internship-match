@@ -36,7 +36,9 @@ def main():
             entry["evaluable"] += 1
 
     # KPI 3 : compétences manquantes (déjà calculées par match_offers.py)
-    top_gaps = data["top_skill_gaps"]
+       gap_counts = Counter(g for o in offers for g in o["gaps"])
+    top_gaps = [{"skill": s, "count": c}
+                for s, c in sorted(gap_counts.items(), key=lambda kv: (-kv[1], kv[0]))]
 
     # KPI 4 : répartition par niveau de score
     bands = {
