@@ -35,8 +35,8 @@ def main():
         if o["evaluable"]:
             entry["evaluable"] += 1
 
-    # KPI 3 : compétences manquantes (déjà calculées par match_offers.py)
-       gap_counts = Counter(g for o in offers for g in o["gaps"])
+    # KPI 3 : toutes les compétences manquantes, classées par nombre puis par nom
+    gap_counts = Counter(g for o in offers for g in o["gaps"])
     top_gaps = [{"skill": s, "count": c}
                 for s, c in sorted(gap_counts.items(), key=lambda kv: (-kv[1], kv[0]))]
 
@@ -83,6 +83,7 @@ def main():
         json.dump(output, f, indent=2, ensure_ascii=False)
     print(f"Écrit : {OUTPUT_PATH}")
     print(f"  offres : {len(offers)}, évaluables : {n_evaluable}")
+    print(f"  compétences manquantes listées : {len(top_gaps)}")
     print(f"  candidatures : {sent}, réponses : {answered}")
 
 
