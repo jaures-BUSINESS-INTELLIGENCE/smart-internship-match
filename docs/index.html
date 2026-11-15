@@ -19,9 +19,11 @@
   .card { background:var(--card); border:1px solid var(--line); border-radius:10px;
           padding:16px; margin-bottom:16px; }
   .big { font-size:3rem; font-weight:700; line-height:1; }
+  .row { display:flex; gap:32px; flex-wrap:wrap; }
   .decision { color:var(--muted); font-size:.9rem; margin-top:8px; }
   .note { border-left:4px solid var(--warn); padding:8px 12px; background:var(--card);
           border-radius:4px; margin:16px 0; }
+  footer { margin-top:32px; }
 </style>
 </head>
 <body>
@@ -75,7 +77,35 @@
       l'ordre du classement.</p>
   </div>
 
-  <!-- 3. Résultat et qualité : à ajouter -->
+  <h2>3. Résultat</h2>
+
+  <div class="card">
+    <h3>Candidatures</h3>
+    <div class="row">
+      <div><div class="big" id="kpi-sent">–</div>
+        <p class="muted">candidatures envoyées</p></div>
+      <div><div class="big" id="kpi-answered">–</div>
+        <p class="muted">réponses reçues</p></div>
+    </div>
+    <p class="muted" id="outcome-note"></p>
+    <p class="decision">Décision : si les réponses restent rares, revoir le choix des offres
+      ou le contenu des lettres, plutôt qu'envoyer plus de candidatures.</p>
+  </div>
+
+  <h2>4. Qualité du travail de l'IA</h2>
+
+  <div class="card">
+    <h3>Affirmations non appuyées dans les brouillons de lettre</h3>
+    <canvas id="chart-quality" height="110" role="img"
+      aria-label="Nombre d'affirmations non appuyées par mes preuves, version 1 contre version 2 du prompt"></canvas>
+    <p class="muted">Total sur 3 brouillons relus à la main. Petit échantillon, un seul
+      relecteur, et plusieurs changements de prompt à la fois : c'est un indice, pas une
+      mesure précise.</p>
+    <p class="decision">Décision : relire chaque brouillon avant tout usage, même avec un
+      prompt amélioré.</p>
+  </div>
+
+  <footer class="muted" id="footer"></footer>
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
@@ -95,6 +125,8 @@ function render(d) {
 
   document.getElementById('status').textContent =
     'Données calculées le ' + d.generated_at.slice(0, 10) + ' · Source : ' + d.source;
+  document.getElementById('footer').textContent =
+    'Données d\'offres : ' + d.source + '. Ce tableau n\'affiche que des totaux.';
 
   // KPI 1 : offres évaluables
   const p = d.pipeline;
@@ -167,6 +199,36 @@ function render(d) {
       scales: { x: { stacked: true, title: { display: true, text: "Nombre d'offres" } },
                 y: { stacked: true } },
       plugins: { legend: { position: 'bottom' } }
+    }
+  });
+
+  // KPI 5 : candidatures
+  const o = d.outcome;
+  document.getElementById('kpi-sent').textContent = o.applications_sent;
+  document.getElementById('kpi-answered').textContent = o.responses_received;
+  document.getElementById('outcome-note').textContent =
+    o.applications_sent === 0
+      ? "Aucune candidature enregistrée pour l'instant : mon tableau de suivi est vide."
+      : 'Taux de réponse : ' + Math.round(100 * o.responses_received / o.applications_sent) + ' %.';
+
+  // KPI 6 : qualité des brouillons
+  const q = d.quality.unsupported_claims_by_version;
+  const versions = Object.keys(q);
+  const names = { v1: 'v1 : premier prompt', v2: 'v2 : prompt corrigé' };
+  new Chart(document.getElementById('chart-quality'), {
+    type: 'bar',
+    data: {
+      labels: versions.map(v => names[v] || v),
+      datasets: [{
+        label: 'Affirmations non appuyées',
+        data: versions.map(v => q[v]),
+        backgroundColor: versions.map((v, i) => i === 0 ? color('--warn') : color('--ok'))
+      }]
+    },
+    options: {
+      scales: { y: { beginAtZero: true, ticks: { stepSize: 5 },
+                     title: { display: true, text: 'Affirmations non appuyées (3 brouillons)' } } },
+      plugins: { legend: { display: false } }
     }
   });
 }
