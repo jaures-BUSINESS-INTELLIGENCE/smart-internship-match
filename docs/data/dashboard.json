@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-11-15T21:57:35Z",
+  "source": "Adzuna (The Adzuna API)",
+  "pipeline": {
+    "n_offers": 100,
+    "n_evaluable": 9,
+    "n_truncated": 100,
+    "by_search_term": {
+      "stage data": {
+        "total": 50,
+        "evaluable": 6
+      },
+      "stage devops": {
+        "total": 50,
+        "evaluable": 3
+      }
+    }
+  },
+  "search": {
+    "top_gaps": [
+      {
+        "skill": "devops",
+        "count": 2
+      },
+      {
+        "skill": "ia",
+        "count": 2
+      },
+      {
+        "skill": "aws",
+        "count": 1
+      },
+      {
+        "skill": "big data",
+        "count": 1
+      },
+      {
+        "skill": "cloud",
+        "count": 1
+      },
+      {
+        "skill": "continuous delivery",
+        "count": 1
+      },
+      {
+        "skill": "data analyse",
+        "count": 1
+      },
+      {
+        "skill": "data architecture",
+        "count": 1
+      },
+      {
+        "skill": "data science",
+        "count": 1
+      },
+      {
+        "skill": "databricks",
+        "count": 1
+      },
+      {
+        "skill": "google cloud",
+        "count": 1
+      },
+      {
+        "skill": "kubernetes",
+        "count": 1
+      },
+      {
+        "skill": "microsoft azure",
+        "count": 1
+      },
+      {
+        "skill": "open source",
+        "count": 1
+      }
+    ],
+    "gaps_based_on_n_offers": 9,
+    "score_bands": {
+      "eligible": 0,
+      "score_positive": 4,
+      "score_zero": 5,
+      "not_evaluable": 91
+    }
+  },
+  "outcome": {
+    "applications_sent": 0,
+    "responses_received": 0
+  },
+  "quality": {
+    "unsupported_claims_by_version": {
+      "v1": 15,
+      "v2": 2
+    }
+  }
+}
