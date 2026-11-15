@@ -53,7 +53,28 @@
       évaluables.</p>
   </div>
 
-  <!-- 2. Efficacité de la recherche : à ajouter -->
+  <h2>2. Efficacité de la recherche</h2>
+
+  <div class="card">
+    <h3 id="gaps-title">Compétences demandées que je n'ai pas</h3>
+    <div id="gaps-wrap" style="position:relative">
+      <canvas id="chart-gaps" role="img"
+        aria-label="Compétences demandées par les offres et absentes de mon profil"></canvas>
+    </div>
+    <p class="muted">Lecture : presque toutes les barres sont à 1 offre. Ce n'est pas un
+      classement fiable, juste une liste de pistes. « ia » et « devops » sont des domaines,
+      pas des outils précis.</p>
+    <p class="decision">Décision : choisir une compétence à développer en priorité.</p>
+  </div>
+
+  <div class="card">
+    <h3>Répartition des offres par niveau de score</h3>
+    <canvas id="chart-bands" height="90" role="img"
+      aria-label="Répartition des offres : éligibles, score positif, score nul, non évaluables"></canvas>
+    <p class="decision">Décision : si presque tout est « non évaluable », ne pas se fier à
+      l'ordre du classement.</p>
+  </div>
+
   <!-- 3. Résultat et qualité : à ajouter -->
 </main>
 
@@ -75,9 +96,11 @@ function render(d) {
   document.getElementById('status').textContent =
     'Données calculées le ' + d.generated_at.slice(0, 10) + ' · Source : ' + d.source;
 
+  // KPI 1 : offres évaluables
   const p = d.pipeline;
   document.getElementById('kpi-evaluable').textContent = p.n_evaluable + ' / ' + p.n_offers;
 
+  // KPI 2 : offres par mot de recherche
   const terms = Object.keys(p.by_search_term);
   new Chart(document.getElementById('chart-terms'), {
     type: 'bar',
@@ -98,6 +121,51 @@ function render(d) {
         x: { stacked: true, title: { display: true, text: "Nombre d'offres" } },
         y: { stacked: true }
       },
+      plugins: { legend: { position: 'bottom' } }
+    }
+  });
+
+  // KPI 3 : compétences manquantes
+  const gaps = d.search.top_gaps;
+  document.getElementById('gaps-title').textContent =
+    "Compétences demandées que je n'ai pas (sur " + d.search.gaps_based_on_n_offers +
+    " offres évaluables)";
+  document.getElementById('gaps-wrap').style.height = (gaps.length * 28 + 90) + 'px';
+  new Chart(document.getElementById('chart-gaps'), {
+    type: 'bar',
+    data: {
+      labels: gaps.map(g => g.skill),
+      datasets: [{ label: "Nombre d'offres", data: gaps.map(g => g.count),
+                   backgroundColor: color('--warn') }]
+    },
+    options: {
+      indexAxis: 'y',
+      maintainAspectRatio: false,
+      scales: { x: { beginAtZero: true, ticks: { stepSize: 1 },
+                     title: { display: true, text: "Nombre d'offres qui la demandent" } } },
+      plugins: { legend: { display: false } }
+    }
+  });
+
+  // KPI 4 : répartition par niveau de score
+  const b = d.search.score_bands;
+  const bands = [
+    ['Éligibles', b.eligible, color('--ok')],
+    ['Score positif', b.score_positive, '#4a90d9'],
+    ['Score nul', b.score_zero, color('--warn')],
+    ['Non évaluables', b.not_evaluable, color('--neutral')]
+  ];
+  new Chart(document.getElementById('chart-bands'), {
+    type: 'bar',
+    data: {
+      labels: ['Offres'],
+      datasets: bands.map(x => ({ label: x[0] + ' (' + x[1] + ')',
+                                  data: [x[1]], backgroundColor: x[2] }))
+    },
+    options: {
+      indexAxis: 'y',
+      scales: { x: { stacked: true, title: { display: true, text: "Nombre d'offres" } },
+                y: { stacked: true } },
       plugins: { legend: { position: 'bottom' } }
     }
   });
