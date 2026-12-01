@@ -3,6 +3,8 @@
 Projet 1 du cours de Business Intelligence (ENSIM, 5e année).
 Auteur : Franck Nana Talom.
 
+**Tableau de bord en ligne :** https://jaures-business-intelligence.github.io/smart-internship-match/
+
 Ce dépôt contient une chaîne de traitement qui m'aide dans ma recherche de stage. Elle récupère des offres, en extrait les compétences demandées avec un modèle de langage local, compare ces compétences à mon profil, propose un brouillon de lettre et suit mes candidatures. Un tableau de bord résume l'ensemble.
 
 ## Chaîne de traitement
@@ -94,6 +96,8 @@ Cette comparaison a des limites : 3 offres seulement, un seul relecteur (moi), e
 | Résultat | candidatures envoyées et réponses reçues |
 | Qualité de l'IA | affirmations non appuyées, v1 contre v2 |
 
+Adresse en ligne : https://jaures-business-intelligence.github.io/smart-internship-match/
+
 Pour l'ouvrir en local :
 
 ```
@@ -144,13 +148,15 @@ Il faut d'abord télécharger l'artefact `raw-offers` du workflow et placer `raw
 
 Ne sont jamais committés : les offres brutes et traitées, mon suivi de candidatures, mes brouillons de lettres, les identifiants d'API.
 
-Le dépôt a été public un moment avec `raw_offers.json` committé. Je l'ai repassé en privé et retiré le fichier, mais il reste dans l'historique Git. Avant toute publication, il faudra soit l'accord du professeur, soit un nouveau dépôt public ne contenant que `docs/`.
+Le dépôt est public. Le tableau de bord n'affiche que des chiffres agrégés : aucun titre, nom d'entreprise ou lien d'annonce Adzuna n'est publié.
+
+Au début du projet, `raw_offers.json` avait été committé par erreur. J'ai repassé le dépôt en privé, retiré le fichier, puis supprimé ce fichier de tout l'historique Git (`git filter-repo`) avant de rendre le dépôt public.
 
 ## Difficultés rencontrées
 
 - API France Travail inaccessible, d'où le passage à Adzuna.
 - Descriptions limitées à 500 caractères : seulement 9 offres sur 100 évaluables. J'avais d'abord estimé à 61 le nombre d'offres contenant un mot technique ; le comptage réel a donné 9.
-- Fichier d'offres publié par erreur (voir Confidentialité). Le workflow qui committait les offres a été remplacé par un artefact.
+- Fichier d'offres committé par erreur (voir Confidentialité). Le workflow qui committait les offres a été remplacé par un artefact, et le fichier a été retiré de l'historique.
 - Windows : encodage UTF-8 à forcer, commandes `echo` cassées sous PowerShell (fichiers CSV créés avec le Bloc-notes), erreur d'indentation en collant une seule ligne dans un script Python.
 - Trois appels à Ollama ont dépassé 300 secondes ; j'ai allongé le délai d'attente.
 
